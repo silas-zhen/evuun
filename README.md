@@ -1,10 +1,10 @@
 # EVUUN
 
-EVUUN is the layer where an AI agent's intent becomes a real-world transaction. When your agent says it's done, it's done: a named provider has confirmed, the price and terms are locked, and money moves only within what you approve.
+EVUUN is the layer where an AI agent’s intent becomes a verified real-world booking and where local creators publish bookable works directly from chat.
 
-Ask for a hotel stay, a table at a restaurant, a local experience, a guide for the day, a curated plan from an independent host, or a flight. EVUUN finds the options, shows you the evidence and the terms, and holds the one you choose. Where a place has no online booking, EVUUN contacts it for you and brings back a confirmed offer.
+Find a hotel worldwide, a restaurant table, a local experience, a guide, a plan from an independent host, or a flight. For offline venues, EVUUN’s multilingual concierge follows up by phone, SMS or email. The merchant confirms the offer. Review the named provider, price and cancellation terms on your EVUUN page before paying. Eligible confirmed arrangements receive a Trip Pass.
 
-You review and approve on a hosted page you control. Afterwards, your agent can follow up on every arrangement: changes, cancellations, refunds and receipts all stay in one place.
+Sign in to Curator Studio to draft an itinerary or experience, upload photos, preview the work and confirm publication. EVUUN strips location and camera metadata from uploaded photos. Direct partners can also offer the same price through an attributed partner link. A guest connection has eight buyer tools. A signed-in connection with creator permissions adds nine tools. Compatible hosts can display the arrangement card and the creator work card.
 
 Publisher: **Monolithos, LLC** · Support: **support@evuun.com**
 
@@ -14,23 +14,38 @@ Remote MCP: **https://evuun.com/mcp** · Transport: **Streamable HTTP**
 
 ## Connect
 
-Add `https://evuun.com/mcp` as a remote MCP server in your host. Complete the EVUUN OAuth authorization flow when prompted. Guest access covers supported pre-payment features; connect an EVUUN account to access its authorized arrangements. Guest access is not a promise of anonymous, credential-free API access.
+Add `https://evuun.com/mcp` in a remote MCP host (Streamable HTTP). Complete EVUUN OAuth. Guest access needs no personal EVUUN login. For creator tools, sign in and grant creator permissions. For supported hosts use OAuth discovery, DCR and PKCE S256. Payment approval takes place on the hosted page. [Host setup guide](docs/HOST_CONNECTIONS.md).
 
-Use the [host connection guide](docs/HOST_CONNECTIONS.md) for Manus, Perplexity Computer, Dify and other MCP hosts. This repository also includes a portable Agent Plugins configuration at its root (`plugin.json`, `mcp.json`). A host supporting that format can discover the connection configuration. Marketplace listing and host-specific acceptance are separate from having a valid package.
+| Access / 权限 | Tools / 可见工具 |
+| --- | --- |
+| Guest · 访客（8） | `evuun_find`, `evuun_open`, `evuun_book`, `evuun_list`, `evuun_watch`, `evuun_rebate`, `evuun_rebate_use`, `evuun_change` |
+| Creator permissions · 登录并授予主理人权限（另加 9） | `evuun_works_list`, `evuun_works_get`, `evuun_works_save_draft`, `evuun_works_media_prepare`, `evuun_works_attach_media`, `evuun_works_publish`, `evuun_works_unpublish`, `evuun_works_archive`, `evuun_works_delete_draft` |
 
-## Ask for a stay
+MCP Apps: `ui://evuun/arrangement-v2.html` (buyer / 履约) and `ui://evuun/work-card-v1.html` (creator / 作品编辑).
 
-> Find a hotel in Bangkok, Thailand, for two adults in one room, 10–12 January 2027. Guest nationality: Taiwan. Quote in USD, up to USD 200 total, with free cancellation if available. Show the actual room details and cancellation deadline. Wait for my selection before preparing a quote; do not pay.
+## Try EVUUN
 
-Provide destination, dates, guests, guest nationality, currency and preferences. Missing conditions should be requested rather than guessed. Returned inventory, prices and cancellation deadlines determine what is actually available. Update example dates before use if they have passed.
+> Find 3 quiet boutique hotels near Shinmonzen in Kyoto for next Friday–Sunday under $450/night with free cancellation, then open the best room matrix.
 
-Search and quote preparation do **not** mean the room is paid or confirmed. The traveler reviews the linked EVUUN page and continues to the hotel supplier's checkout. Preserve the distinction between a quote, payment, supplier confirmation and a refund status. Do not promise direct acceptance of agent-wallet or shared payment tokens.
+> Book a table for 2 at a traditional kaiseki restaurant in Gion this Saturday at 19:00—no shellfish allergy—have EVUUN call the restaurant to confirm.
 
-## Ask for a table
+> Show me authentic tea ceremony or kimono experiences in Kyoto hosted by local specialists.
 
-> Find a table for four near Shibuya in Tokyo next Friday at 7 pm. Check allergies and cancellation terms with the restaurant and bring back the confirmed offer for my approval.
+> Create a new EVUUN curator experience draft for my 3-hour Uji Tea Master Walk in Kyoto at ¥18,000 per person, prepare photo upload, and show me the interactive work card.
 
-Use the connected server's `tools/list` to discover the tools and their current inputs. MCP discovery is public worldwide. Each request uses the provider availability and terms returned for that itinerary.
+> List my published and draft works on EVUUN and check which ones are live across AI hosts.
+
+## 中文
+
+EVUUN 是让 AI agent 的意图变成真实交易的那一层。旅行者可以完成预订，主理人可以在对话里发布可预订的作品。
+
+订全球酒店、餐厅、在地体验、向导、独立主理人的方案或机票。遇到不能网订的门店，EVUUN 用当地语言打电话、发短信或邮件核位，由商户确认。你在自己的 EVUUN 页面核对具名供给方、总价与取消条件，再决定是否付款。符合条件的订单会签发行程通行证。
+
+登录主理人工作室，可以起草路线或体验、上传照片、预览后确认上架。EVUUN 清除照片中的位置与拍摄元数据；直签主理人也可通过带归因的链接提供同价预订。访客连接有 8 个买方工具；登录并授权主理人权限后再加 9 个。支持交互卡片的宿主可展示履约卡和作品编辑卡。
+
+## Developer integration
+
+For host attribution, pass your own `X-EVUUN-Dev-Key` from the host backend. Keep the key server-side. [Developer setup and settlement terms](https://evuun.com/developers).
 
 ## Release status
 
@@ -38,13 +53,3 @@ Use the connected server's `tools/list` to discover the tools and their current 
 - Portable package: **0.6.3-rc.2**, checked against the official Agent Plugins manifest and MCP JSON schemas. This is a distribution candidate, not a claim that each marketplace or host has approved it.
 - This repository contains public configuration, documentation and historical contracts. It contains no production backend, account data, reviewer credentials or payment authority.
 - The earlier distribution is retained in [legacy/2026-10-19](legacy/2026-10-19/). It is historical material, not the current installation contract. Existing historical validation results are not reused as acceptance results for the current hotel workflow.
-
-## 中文
-
-EVUUN 是让 AI agent 的意图变成真实交易的那一层。agent 说办成了，就是真的办成了：有具名的供给方确认，价格和条款已经锁定，钱只在你同意的范围内动。
-
-订酒店、订餐厅、在地体验、找一位向导、独立主理人的方案、机票，都可以交给它。EVUUN 找出选项，把证据和条款摆给你看，替你锁住你选的那一个。没有网上预订的地方，EVUUN 替你去联系，带回一个确认过的报价。
-
-你在自己的托管页上核对、同意。之后改期、取消、退款、收据，agent 都能替你接着跟。
-
-在支持远程 MCP 的应用中添加 `https://evuun.com/mcp`，按提示完成 EVUUN 授权。
