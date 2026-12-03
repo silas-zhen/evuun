@@ -45,7 +45,7 @@ EVUUN 是让 AI agent 的意图变成真实交易的那一层。旅行者可以�
 
 ## Developer integration
 
-For host attribution, pass your own `X-EVUUN-Dev-Key` from the host backend. Keep the key server-side. [Developer setup and settlement terms](https://evuun.com/developers).
+For host attribution, pass your own `X-EVUUN-Dev-Key` from the host backend. Keep the key server-side. [Developer integration guide](docs/DEVELOPER_INTEGRATION.md).
 
 ## Release status
 

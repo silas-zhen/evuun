@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.evuun/network",
   "title": "EVUUN",
-  "description": "EVUUN is the layer where an AI agent's intent becomes a real-world transaction.",
-  "version": "0.4.4",
+  "description": "Real-world bookings, AI concierge calls and creator publishing from your AI agent.",
+  "version": "0.5.0",
   "websiteUrl": "https://evuun.com/docs/",
   "remotes": [
     {
@@ -11,25 +11,44 @@
       "url": "https://evuun.com/mcp"
     }
   ],
+  "repository": {
+    "url": "https://github.com/silas-zhen/evuun",
+    "source": "github"
+  },
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "com.evuun": {
         "documentation": "https://evuun.com/docs/",
+        "developers": "https://evuun.com/developers",
+        "curator_studio": "https://evuun.com/curator",
         "support": "support@evuun.com",
         "privacy": "https://evuun.com/privacy/",
         "terms": "https://evuun.com/terms/",
-        "authentication": "Use the EVUUN OAuth authorization flow. Guest access covers supported pre-payment features; connected accounts access only authorized arrangements.",
-        "scope": "Ask for a hotel stay, a table at a restaurant, a local experience, a guide for the day, a curated plan from an independent host, or a flight. EVUUN finds the options, shows you the evidence and the terms, and holds the one you choose. Where a place has no online booking, EVUUN contacts it for you and brings back a confirmed offer.",
-        "checkout": "You review and approve on a hosted page you control. Afterwards, your agent can follow up on every arrangement: changes, cancellations, refunds and receipts all stay in one place.",
-        "metadata_revision": "2026-11-27; COO-approved positioning and full service scope; directory metadata update, not a backend release",
-        "description_en": "EVUUN is the layer where an AI agent's intent becomes a real-world transaction. When your agent says it's done, it's done: a named provider has confirmed, the price and terms are locked, and money moves only within what you approve.\n\nAsk for a hotel stay, a table at a restaurant, a local experience, a guide for the day, a curated plan from an independent host, or a flight. EVUUN finds the options, shows you the evidence and the terms, and holds the one you choose. Where a place has no online booking, EVUUN contacts it for you and brings back a confirmed offer.\n\nYou review and approve on a hosted page you control. Afterwards, your agent can follow up on every arrangement: changes, cancellations, refunds and receipts all stay in one place.",
-        "description_zh": "EVUUN 是让 AI agent 的意图变成真实交易的那一层。agent 说办成了，就是真的办成了：有具名的供给方确认，价格和条款已经锁定，钱只在你同意的范围内动。\n\n订酒店、订餐厅、在地体验、找一位向导、独立主理人的方案、机票，都可以交给它。EVUUN 找出选项，把证据和条款摆给你看，替你锁住你选的那一个。没有网上预订的地方，EVUUN 替你去联系，带回一个确认过的报价。\n\n你在自己的托管页上核对、同意。之后改期、取消、退款、收据，agent 都能替你接着跟。",
-        "tagline": "Real-world bookings, confirmed for your agent"
+        "authentication": "OAuth 2.0 with PKCE S256 and Dynamic Client Registration. Guest grants expose eight buyer tools. A signed-in account with creator permissions adds nine Curator Studio tools (17 total). Compatible hosts display arrangement and creator work cards.",
+        "scope": "Two-sided real-world commerce for AI agents: (1) Buyer discovery, live room/cancellation verification, AI outbound restaurant reservation calls, and locked quotes across hotels, dining, experiences, and flights; (2) Creator Studio tools (evuun_works_*) to draft, upload EXIF-stripped photos, and publish bookable travel works directly inside chat.",
+        "checkout": "Travelers review the named provider, locked price and cancellation terms and approve payment on the hosted EVUUN page.",
+        "metadata_revision": "2026-12-03: added nine signed-in Curator Studio tools, a hosted work card and G7 concierge outreach.",
+        "tagline": "Real-world bookings & creator publishing, confirmed for your agent",
+        "description_en": "EVUUN turns an AI agent’s intent into a real-world booking. Travelers can book hotels, dining and local experiences. For offline venues, the concierge can confirm availability by phone, SMS or email. Travelers review the provider, price and cancellation terms before paying on the EVUUN page. Local creators can draft a bookable work, upload photos, preview it and confirm publication in chat.",
+        "description_zh": "EVUUN 是让 AI agent 的意图变成真实交易的那一层。旅行者可以完成预订，主理人可以在对话里发布可预订的作品。\n\n订全球酒店、餐厅、在地体验、向导、独立主理人的方案或机票。遇到不能网订的门店，EVUUN 用当地语言打电话、发短信或邮件核位，由商户确认。你在自己的 EVUUN 页面核对具名供给方、总价与取消条件，再决定是否付款。符合条件的订单会签发行程通行证。\n\n登录主理人工作室，可以起草路线或体验、上传照片、预览后确认上架。EVUUN 清除照片中的位置与拍摄元数据；直签主理人也可通过带归因的链接提供同价预订。访客连接有 8 个买方工具；登录并授权主理人权限后再加 9 个。支持交互卡片的宿主可展示履约卡和作品编辑卡。",
+        "description_ja": "EVUUN は、AI エージェントへの依頼を現実の予約につなげ、地域のクリエイターが対話から予約可能な旅程や体験を公開できる取引ネットワークです。ホテル、レストラン、現地体験やガイドを探せます。オンライン予約ができない店舗には現地の言葉で電話、SMS またはメールで問い合わせます。提供者、料金、取消条件を確認し、EVUUN の専用ページで支払いを承認してください。 クリエイターはチャットから下書きを作成し、写真を登録してプレビュー後に公開できます。"
       }
     }
   },
-  "repository": {
-    "url": "https://github.com/silas-zhen/evuun",
-    "source": "github"
-  }
+  "icons": [
+    {
+      "src": "https://evuun.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://evuun.com/assets/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ]
 }
