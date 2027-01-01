@@ -1,10 +1,12 @@
 # EVUUN
 
-> Hotel stays through your agent. Remote MCP with OAuth; search, room/cancellation evidence and quote preparation precede traveler checkout.
+> Book hotels, arrange dining and local experiences, or publish bookable itineraries with your AI agent. Connect to https://evuun.com/mcp using Streamable HTTP and OAuth.
 
+- [GitHub MCP Registry](https://github.com/mcp/com.evuun/network)
+- [Tool catalog](https://github.com/silas-zhen/evuun/blob/main/tool-catalog.json)
 - [Current overview](https://github.com/silas-zhen/evuun/blob/main/README.md)
 - [Host connection guide](https://github.com/silas-zhen/evuun/blob/main/docs/HOST_CONNECTIONS.md)
-- [Hotel workflow](https://github.com/silas-zhen/evuun/blob/main/docs/agent-guide.md)
+- [Traveler and creator workflows](https://github.com/silas-zhen/evuun/blob/main/docs/agent-guide.md)
 - [Public product documentation](https://evuun.com/docs/)
 - [Privacy](https://evuun.com/privacy/)
 - [Terms](https://evuun.com/terms/)

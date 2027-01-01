@@ -1,41 +1,109 @@
 {
-  "as_of": "2026-11-15",
+  "as_of": "2026-12-31",
   "kind": "observed_tool_names_not_input_schemas",
   "endpoint": "https://evuun.com/mcp",
   "authoritative_schema": "MCP tools/list after host authorization",
-  "snapshot_source": "Directory metadata observed on 15 November 2026; final core release may change annotations",
+  "snapshot_source": "Authorized EVUUN MCP tool list. Clients may expose a subset according to the user's grant, account and service availability.",
   "tools": [
     {
       "name": "evuun_find",
-      "purpose": "Find hotel offers from travel conditions"
+      "purpose": "Find available stays, restaurants and local experiences",
+      "group": "buyer"
     },
     {
       "name": "evuun_open",
-      "purpose": "Read returned evidence or an authorized arrangement"
+      "purpose": "Read returned evidence or an authorized arrangement",
+      "group": "buyer"
     },
     {
       "name": "evuun_book",
-      "purpose": "Prepare a selected hotel quote; does not itself establish payment"
+      "purpose": "Prepare the selected offer for review and checkout",
+      "group": "buyer"
     },
     {
       "name": "evuun_list",
-      "purpose": "List arrangements within authorized scope"
+      "purpose": "List arrangements within authorized scope",
+      "group": "buyer"
     },
     {
       "name": "evuun_watch",
-      "purpose": "Read arrangement updates within authorized scope"
+      "purpose": "Read arrangement updates within authorized scope",
+      "group": "buyer"
     },
     {
       "name": "evuun_change",
-      "purpose": "Request an authorized arrangement change; obtain user approval"
+      "purpose": "Cancel an eligible item after checking the fee and getting approval",
+      "group": "buyer"
     },
     {
       "name": "evuun_rebate",
-      "purpose": "Read authorized rebate information"
+      "purpose": "Read authorized rebate information",
+      "group": "buyer"
     },
     {
       "name": "evuun_rebate_use",
-      "purpose": "Authorized rebate actions; hotel redemption is not claimed"
+      "purpose": "Authorized rebate actions; hotel redemption is not claimed",
+      "group": "buyer"
+    },
+    {
+      "name": "evuun_get_item_modifiers",
+      "purpose": "Inspect available item options. Ask for approval before creating a checkout.",
+      "group": "buyer"
+    },
+    {
+      "name": "evuun_reorder",
+      "purpose": "Prepare a repeat order from an eligible prior order with the user’s approval.",
+      "group": "buyer"
+    },
+    {
+      "name": "evuun_works_list",
+      "purpose": "List the creator’s works",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_get",
+      "purpose": "Open one authorized work",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_save_draft",
+      "purpose": "Save a new or revised draft",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_media_prepare",
+      "purpose": "Prepare a media upload",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_attach_media",
+      "purpose": "Attach uploaded media to a work",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_publish",
+      "purpose": "Publish a reviewed work after confirmation",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_unpublish",
+      "purpose": "Remove a work from public view after confirmation",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_archive",
+      "purpose": "Archive a work after confirmation",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_delete_draft",
+      "purpose": "Delete a draft after explicit confirmation",
+      "group": "creator"
+    },
+    {
+      "name": "evuun_works_ai_assist",
+      "purpose": "Assist with content for the creator’s work",
+      "group": "creator"
     }
   ],
   "old_catalog": "legacy/2026-10-19/tool-catalog.json"

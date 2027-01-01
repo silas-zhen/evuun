@@ -1,6 +1,6 @@
 # Connect EVUUN to your host
 
-Updated 15 November 2026. These are setup instructions, not a record of completed host tests or public marketplace approval.
+Use the instructions below for a host that supports remote MCP and OAuth.
 
 ## Shared settings
 
@@ -13,6 +13,14 @@ Updated 15 November 2026. These are setup instructions, not a record of complete
 | Documentation | https://evuun.com/docs/ |
 
 Use the host's remote MCP/OAuth setup. Review the requested access. Guest mode covers supported pre-payment operations; account mode accesses only authorized arrangements. Do not copy browser cookies, shared administrator keys or reviewer credentials into public configuration. Installation does not authorize spending.
+
+## GitHub Copilot and VS Code
+
+Open [EVUUN in the GitHub MCP Registry](https://github.com/mcp/com.evuun/network), choose the VS Code installation option, review the server address and finish OAuth. If your organization manages MCP access, follow its approval process. After connecting, ask to list your arrangements without making changes.
+
+## Grok and Grok Bot
+
+Check the [public plugin marketplace](https://grok.com/marketplace/plugins) for availability in your app. If your client offers a custom remote MCP connection, use the shared settings above and complete OAuth. A manual connection applies to your account. Availability in the public catalog and in each Grok app is managed separately by the platform.
 
 ## Manus
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "evuun",
-  "version": "0.6.3-rc.2",
-  "description": "Hotel stays through your agent.",
+  "version": "0.6.3-rc.4",
+  "description": "Book hotels worldwide, arrange dining and local experiences, or publish bookable itineraries through your AI agent.",
   "author": {
     "name": "Monolithos, LLC"
   },

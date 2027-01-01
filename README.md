@@ -4,7 +4,7 @@ EVUUN is the layer where an AI agent’s intent becomes a verified real-world bo
 
 Find a hotel worldwide, a restaurant table, a local experience, a guide, a plan from an independent host, or a flight. For offline venues, EVUUN’s multilingual concierge follows up by phone, SMS or email. The merchant confirms the offer. Review the named provider, price and cancellation terms on your EVUUN page before paying. Eligible confirmed arrangements receive a Trip Pass.
 
-Sign in to Curator Studio to draft an itinerary or experience, upload photos, preview the work and confirm publication. EVUUN strips location and camera metadata from uploaded photos. Direct partners can also offer the same price through an attributed partner link. A guest connection has eight buyer tools. A signed-in connection with creator permissions adds nine tools. Compatible hosts can display the arrangement card and the creator work card.
+Sign in to Curator Studio to draft an itinerary or experience, upload photos, preview the work and confirm publication. EVUUN strips location and camera metadata from uploaded photos. Direct partners can also offer the same price through an attributed partner link. The public MCP catalog covers 10 buyer tools and 10 creator tools. Your connection shows the tools your account and permissions allow. Compatible hosts can display the arrangement card and the creator work card.
 
 Publisher: **Monolithos, LLC** · Support: **support@evuun.com**
 
@@ -14,12 +14,14 @@ Remote MCP: **https://evuun.com/mcp** · Transport: **Streamable HTTP**
 
 ## Connect
 
+[Open EVUUN in the GitHub MCP Registry](https://github.com/mcp/com.evuun/network) to install it in a supported client, including VS Code. [Browse the tool catalog](tool-catalog.json).
+
 Add `https://evuun.com/mcp` in a remote MCP host (Streamable HTTP). Complete EVUUN OAuth. Guest access needs no personal EVUUN login. For creator tools, sign in and grant creator permissions. For supported hosts use OAuth discovery, DCR and PKCE S256. Payment approval takes place on the hosted page. [Host setup guide](docs/HOST_CONNECTIONS.md).
 
 | Access / 权限 | Tools / 可见工具 |
 | --- | --- |
-| Guest · 访客（8） | `evuun_find`, `evuun_open`, `evuun_book`, `evuun_list`, `evuun_watch`, `evuun_rebate`, `evuun_rebate_use`, `evuun_change` |
-| Creator permissions · 登录并授予主理人权限（另加 9） | `evuun_works_list`, `evuun_works_get`, `evuun_works_save_draft`, `evuun_works_media_prepare`, `evuun_works_attach_media`, `evuun_works_publish`, `evuun_works_unpublish`, `evuun_works_archive`, `evuun_works_delete_draft` |
+| Buyer · 买家（10） | `evuun_find`, `evuun_open`, `evuun_book`, `evuun_list`, `evuun_watch`, `evuun_rebate`, `evuun_rebate_use`, `evuun_change`, `evuun_get_item_modifiers`, `evuun_reorder` |
+| Creator permissions · 登录并授予主理人权限（另加 10） | `evuun_works_list`, `evuun_works_get`, `evuun_works_save_draft`, `evuun_works_media_prepare`, `evuun_works_attach_media`, `evuun_works_publish`, `evuun_works_unpublish`, `evuun_works_archive`, `evuun_works_delete_draft`, `evuun_works_ai_assist` |
 
 MCP Apps: `ui://evuun/arrangement-v2.html` (buyer / 履约) and `ui://evuun/work-card-v1.html` (creator / 作品编辑).
 
@@ -41,7 +43,7 @@ EVUUN 是让 AI agent 的意图变成真实交易的那一层。旅行者可以�
 
 订全球酒店、餐厅、在地体验、向导、独立主理人的方案或机票。遇到不能网订的门店，EVUUN 用当地语言打电话、发短信或邮件核位，由商户确认。你在自己的 EVUUN 页面核对具名供给方、总价与取消条件，再决定是否付款。符合条件的订单会签发行程通行证。
 
-登录主理人工作室，可以起草路线或体验、上传照片、预览后确认上架。EVUUN 清除照片中的位置与拍摄元数据；直签主理人也可通过带归因的链接提供同价预订。访客连接有 8 个买方工具；登录并授权主理人权限后再加 9 个。支持交互卡片的宿主可展示履约卡和作品编辑卡。
+登录主理人工作室，可以起草路线或体验、上传照片、预览后确认上架。EVUUN 清除照片中的位置与拍摄元数据；直签主理人也可通过带归因的链接提供同价预订。目录包含 10 个买家工具和 10 个主理人工具。具体可见范围取决于账号和授权。支持交互卡片的宿主可展示履约卡和作品编辑卡。
 
 ## Developer integration
 
@@ -50,6 +52,6 @@ For host attribution, pass your own `X-EVUUN-Dev-Key` from the host backend. Kee
 ## Release status
 
 - Official Registry identity: `com.evuun/network`, [latest published metadata](https://registry.modelcontextprotocol.io/v0.1/servers/com.evuun%2Fnetwork/versions/latest).
-- Portable package: **0.6.3-rc.2**, checked against the official Agent Plugins manifest and MCP JSON schemas. This is a distribution candidate, not a claim that each marketplace or host has approved it.
+- Portable plugin manifest: **0.6.3-rc.4**. Marketplace availability varies by host. The repository’s `server.json` records the Registry 0.5.0 release. Use the authorized `tools/list` response for current capabilities.
 - This repository contains public configuration, documentation and historical contracts. It contains no production backend, account data, reviewer credentials or payment authority.
-- The earlier distribution is retained in [legacy/2026-10-19](legacy/2026-10-19/). It is historical material, not the current installation contract. Existing historical validation results are not reused as acceptance results for the current hotel workflow.
+- The earlier distribution is retained in [legacy/2026-10-19](legacy/2026-10-19/). It is historical material, not the current installation contract. Existing historical validation results are not reused as acceptance results for current workflows.

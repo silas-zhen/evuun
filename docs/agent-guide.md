@@ -1,6 +1,8 @@
-# EVUUN hotel integration
+# EVUUN for travelers and creators
 
-Use the [connection guide](HOST_CONNECTIONS.md) and the live MCP schemas. The current release's directory tools were observed as `evuun_find`, `evuun_open`, `evuun_book`, `evuun_list`, `evuun_watch`, `evuun_change`, `evuun_rebate` and `evuun_rebate_use`. Availability and inputs depend on authorization and the current server; this list is not an immutable schema or a permission grant.
+Start with the [connection guide](HOST_CONNECTIONS.md). Use [the catalog](../tool-catalog.json) to discover capabilities. Read current tool schemas after OAuth and offer only the actions available to this connection.
+
+## Hotel stays
 
 1. Collect destination, future dates, guest counts, guest nationality, currency and preferences.
 2. Find returned offers and explain only their actual evidence, total price and cancellation terms. Missing facts remain missing.
@@ -10,10 +12,18 @@ Use the [connection guide](HOST_CONNECTIONS.md) and the live MCP schemas. The cu
 
 Rebate tools do not imply that hotel rebate redemption is currently available. Do not apply a balance or initiate any financial action merely to demonstrate a connector.
 
+## Restaurants and local experiences
+
+Find options for the requested time, party and location. Before contacting a venue, ask what details may be shared and obtain permission. Distinguish a request sent to a venue from a reservation confirmed by the venue. Check current options, price and terms again before repeating an order.
+
+## Creators
+
+Sign in with creator access. Start with a draft, confirm the price and availability, then attach the creator’s approved photos. Show a preview and ask for explicit approval before publishing. Reopen the work to check its actual status. Ask before unpublishing, archiving or deleting a draft.
+
 ## Agents without MCP
 
-Agents can read https://evuun.com/docs/ to understand EVUUN. A browser may follow an authorized hosted arrangement link supplied by the service. This does not establish an unauthenticated public API for creating the first search. No new public REST/OpenAPI, A2A endpoint or universal zero-install booking route is claimed here. Use only a documented, available route and keep the user's approval boundary.
+Agents can read https://evuun.com/docs/ to understand EVUUN. A browser may follow an authorized hosted arrangement link supplied by the service. This does not establish an unauthenticated public API for creating the first search. Use only a documented, available route and keep the user's approval boundary.
 
 ## Historical material
 
-The [October archive](../legacy/2026-10-19/) preserves earlier contracts and examples for reference. Do not use their old tool names, anonymous grants, payment rules or test outcomes as a description of this hotel release.
+The [October archive](../legacy/2026-10-19/) preserves earlier contracts and examples for reference. Do not use their old tool names, anonymous grants, payment rules or test outcomes as a description of current behavior.
