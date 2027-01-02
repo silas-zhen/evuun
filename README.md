@@ -55,3 +55,18 @@ For host attribution, pass your own `X-EVUUN-Dev-Key` from the host backend. Kee
 - Portable plugin manifest: **0.6.3-rc.4**. Marketplace availability varies by host. The repository’s `server.json` records the Registry 0.5.0 release. Use the authorized `tools/list` response for current capabilities.
 - This repository contains public configuration, documentation and historical contracts. It contains no production backend, account data, reviewer credentials or payment authority.
 - The earlier distribution is retained in [legacy/2026-10-19](legacy/2026-10-19/). It is historical material, not the current installation contract. Existing historical validation results are not reused as acceptance results for current workflows.
+
+## License and scope
+
+The [MIT License](LICENSE) covers only the EVUUN public plugin materials listed below, including their configuration examples and documentation.
+
+- Plugin and MCP configuration — `plugin.json`, `mcp.json`, `server.json`, `tool-catalog.json`, `docs/codex-mcp.toml.example`
+- Integration guides and examples — `README.md`, `PUBLIC_AGENTS.md`, `llms.txt`, `docs/HOST_CONNECTIONS.md`, `docs/agent-guide.md`, `docs/DEVELOPER_INTEGRATION.md`
+
+Monolithos, LLC reserves all rights in the EVUUN and Monolithos brands, trademarks, logos and icons, including `assets/icon.png`. The MIT License grants no trademark rights and does not imply endorsement.
+
+Monolithos, LLC retains all rights in its hosted services, backend code, booking and payment systems, rebate logic, data and business processes. Service access remains subject to the applicable EVUUN terms and user authorization. The license does not extend to linked resources, third-party content or historical materials outside the list above. The full MIT permissions apply to the listed plugin materials.
+
+### 中文说明
+
+[MIT 许可证](LICENSE)仅适用于上方列出的 EVUUN 公开插件配置、示例和接入文档。Monolithos, LLC 保留 EVUUN 与 Monolithos 的品牌、商标、标志及图标权利，以及托管服务、后端代码、预订与支付系统、返利逻辑、数据和业务流程的权利。服务调用遵循适用的 EVUUN 条款及用户授权。外部链接指向的内容、第三方内容及清单之外的历史资料均不在本次授权范围内。
